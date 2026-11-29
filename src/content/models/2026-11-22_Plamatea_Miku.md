@@ -28,7 +28,7 @@ paints:
     name: "幻影灰"
     base: "灰色補土"
     shadow: "GX101 Clear Black"
-    topcoat: "PU04 絲絨消光/JW011 半光澤"
+    topcoat: "PU04 絲絨消光"
     note: "水貼前 JW010 光澤"
 
   - location: "副色"
