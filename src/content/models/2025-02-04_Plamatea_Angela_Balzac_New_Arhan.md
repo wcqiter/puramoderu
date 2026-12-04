@@ -7,7 +7,7 @@ cover:
 xUrl: "https://x.com/dennisiter/status/1886802534129598613"
 hpoiUrl: "https://www.hpoi.net/album/297901"
 series: PLAMATEA
-tags: [PLAMATEA, GoodSmile, MODEROID]
+tags: [PLAMATEA, GoodSmile, MODEROID, 楽園追放]
 
 # ['原裝', 'GK', '殺肉', '第三方改件', '膠板/補土自制', '3D打印', '其他']
 parts: 
