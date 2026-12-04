@@ -17,7 +17,7 @@ parts:
     note: ""
   - location: "面具"
     source: "1/12 Puripura Figure Mask Japanese"
-    type: ""
+    type: "其他"
     note: ""
 
 paints:
