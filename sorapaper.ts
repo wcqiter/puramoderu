@@ -23,9 +23,9 @@ const config = {
     ]
   },
   now: {
-    listening: "米哈遊遊戲[原神、崩壞：星穹鐵道、絕區零、崩壞3]、少女前線2：追放、明日方舟：終末地、碧藍航線",
+    listening: "米哈遊遊戲[原神、崩壞：星穹鐵道、絕區零、崩壞3、星布谷地]、少女前線2：追放、明日方舟：終末地、碧藍航線、藍色星原：旅謠",
     reading: "網頁全端、雲端、架構、網絡安全、程式語言",
-    working: "エルメダ / Robot Aria"
+    working: "Robot Aria / 異世界旅行手帳 04 新人レンジャー レベッカ・ヒル / エルメダ / PLAMATEA 結城友奈"
   },
   featureFlags: {
     travel: false
