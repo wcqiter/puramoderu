@@ -34,7 +34,7 @@ paints:
     topcoat: "JW012 消光"
     note: "CL01 White Peach"
   
-  - location: "兔女郎裝 / 兔兒"
+  - location: "兔女郎裝 / 兔耳"
     brand: "相羽"
     code: "MP02"
     name: "棱镜蓝黑"
@@ -90,7 +90,7 @@ paints:
 
   - location: "地台"
     brand: "郡士 + 匠域 + 相羽"
-    code: "C69 + JW028 + "
+    code: "C69 + JW028 + MP02"
     name: "Off White + 薰衣草紫 + 棱镜蓝黑"
     base: "灰色補土"
     shadow: ""
