@@ -2,7 +2,7 @@
 title: "バーゼラルド Archer ver."
 pubDate: 2022-07-23
 cover:
-  src: "https://r2-puramoderu.dennisiter.cc/2022-07-23/1.jpg"
+  src: "https://r2-puramoderu.dennisiter.cc/2022-07-23/1.png"
   alt: ""
 xUrl: "https://x.com/dennisiter/status/1550514127327506432"
 hpoiUrl: "https://www.hpoi.net/album/170152"

@@ -2,7 +2,7 @@
 title: "Chaos & Pretty アリス"
 pubDate: 2022-07-27
 cover:
-  src: "https://r2-puramoderu.dennisiter.cc/2022-07-27/1.jpg"
+  src: "https://r2-puramoderu.dennisiter.cc/2022-07-27/1.png"
   alt: ""
 xUrl: "https://x.com/dennisiter/status/1552283718978777098"
 hpoiUrl: "https://www.hpoi.net/album/170917"
